@@ -1,4 +1,4 @@
-# Servidor de suporte ao desenvolvimento do  bot `!StarAlien`
+## Servidor de suporte ao desenvolvimento do  bot `!StarAlien`
 
 | Característica | Servidor Discord\( !StarAlien \) |
 | :--- | :--- |
@@ -23,7 +23,7 @@
 
 3 - Ao registrar no servidor, o usuário obrigatoriamente estará concordando com as regras do servidor, caso não concorde sugiro sair do servidor.
 
-# Eu posso ser punido por algo que não esteja informado nas regras do servidor?
+## Eu posso ser punido por algo que não esteja informado nas regras do servidor?
 
 Sim, não necessariamente algo que o usuário fizer precisa obrigatoriamente estar listado nas regras do servidor. O Dono do servidor tem total liberdade de punir o usuário da forma que quiser sem aviso prévio .
 
