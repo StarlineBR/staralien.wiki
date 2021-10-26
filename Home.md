@@ -1,12 +1,3 @@
-
----
-description: Servidor de suporte do desenvolvimento do bot StarAlien.
----
-
-# Bem-vindo\(a\)
-
-#### !StarAlien
-
 #### Servidor de suporte ao desenvolvimento do  bot `!StarAlien`
 
 | Característica | Servidor Discord\( !StarAlien \) |
