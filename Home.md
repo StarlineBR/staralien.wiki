@@ -19,11 +19,9 @@
 
 1 - O usuário deve manjar um pouco do discord, bots... pois no servidor vai ter sistema de registro com interação via discord e bot.
 
-2 - Não pode entrar no servidor com convite em Status Custom, pois o bot vai expulsar automaticamente o usuário que tiver invites.
+2 - É de extrema importância o usuário ler os canais `📑┃regras, 📑┃regras-registrados, 📑┃faq e 📑┃termos` seguindo à risca o que esta sendo informado.
 
-3 - É de extrema importância o usuário ler os canais `📑│regras-personalizadas, 📑│termo-de-consentimento, 📑│anotações, 📑│regras e 📑│faq` seguindo à risca o que esta sendo informado.
-
-4 - Ao registrar no servidor, o usuário obrigatoriamente estará concordando com as regras do servidor, caso não concorde sugiro sair do servidor.
+3 - Ao registrar no servidor, o usuário obrigatoriamente estará concordando com as regras do servidor, caso não concorde sugiro sair do servidor.
 
 ### Eu posso ser punido por algo que não esteja informado nas regras do servidor?
 
