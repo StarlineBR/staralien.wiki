@@ -1,4 +1,4 @@
-#### Servidor de suporte ao desenvolvimento do  bot `!StarAlien`
+### Servidor de suporte ao desenvolvimento do  bot `!StarAlien`
 
 | Característica | Servidor Discord\( !StarAlien \) |
 | :--- | :--- |
